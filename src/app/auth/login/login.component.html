@@ -1,0 +1,62 @@
+<main class="auth-shell">
+  <section class="auth-card">
+    <aside class="auth-visual">
+      <a class="brand" href="/" aria-label="InterviewHub home">
+        <span class="brand-mark"><mat-icon aria-hidden="true">forum</mat-icon></span>
+        <span>Interview<span>Hub</span></span>
+      </a>
+
+      <div class="visual-copy">
+        <span class="eyebrow">WELCOME BACK</span>
+        <h2>Turn every interview into a <em>learning opportunity.</em></h2>
+        <p>Share real experiences, ask honest questions, and prepare with people who have been there.</p>
+      </div>
+
+    </aside>
+
+    <section class="auth-content">
+      <div class="form-wrap">
+        <div class="mobile-brand"><span class="brand-mark"><mat-icon aria-hidden="true">forum</mat-icon></span>Interview<span>Hub</span></div>
+
+        <header>
+          <span class="eyebrow dark">SIGN IN</span>
+          <h1>Welcome back</h1>
+          <p>Continue your interview journey.</p>
+        </header>
+
+        <form [formGroup]="loginForm" (ngSubmit)="loginSubmit()">
+          <mat-form-field appearance="outline" class="full-field">
+            <mat-label>Email</mat-label>
+            <input matInput type="email" name="email" formControlName="email"
+             placeholder="you@example.com" autocomplete="email">
+             <mat-error *ngIf="loginForm.get('email').hasError('required')">Email is required</mat-error>
+             <mat-error *ngIf="loginForm.get('email').hasError('email')">Email pattern should valid</mat-error>
+          </mat-form-field>
+
+          <mat-form-field appearance="outline" class="full-field">
+            <mat-label>Password</mat-label>
+            <input matInput type="password" name="password" formControlName="password"
+             placeholder="Enter your password" autocomplete="current-password">
+              <mat-error *ngIf="loginForm.get('password').hasError('required')">Password is required</mat-error>
+             <mat-error *ngIf="loginForm.get('password').hasError('minlength')">Password at least have 6 characters</mat-error>
+            <button mat-icon-button matSuffix type="button" aria-label="Show password"><mat-icon>visibility_off</mat-icon></button>
+          </mat-form-field>
+
+          <div class="options-row">
+            <mat-checkbox>Keep me signed in</mat-checkbox>
+            <a href="/auth/forgot-password">Forgot password?</a>
+          </div>
+
+          <button mat-raised-button class="primary-button" type="submit" >Sign in <mat-icon iconPositionEnd>arrow_forward</mat-icon></button>
+        </form>
+
+        <div class="divider"><span>or continue with</span></div>
+        <button mat-stroked-button class="google-button" type="button">
+          <span class="google-g" aria-hidden="true">G</span> Continue with Google
+        </button>
+
+        <p class="switch-copy">New to InterviewHub? <a style="cursor: pointer;" (click)="createAccount()">Create an account</a></p>
+      </div>
+    </section>
+  </section>
+</main>

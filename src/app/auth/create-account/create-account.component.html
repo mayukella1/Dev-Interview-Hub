@@ -1,0 +1,52 @@
+<main class="auth-shell">
+  <section class="auth-card">
+    <aside class="auth-visual">
+      <a class="brand" href="/" aria-label="InterviewHub home">
+        <span class="brand-mark"><mat-icon aria-hidden="true">forum</mat-icon></span>
+        <span>Interview<span>Hub</span></span>
+      </a>
+
+      <div class="visual-copy">
+        <span class="eyebrow">START YOUR JOURNEY</span>
+        <h2>Your next opportunity starts with <em>shared experience.</em></h2>
+        <p>Learn from real interviews, prepare with confidence, and connect with people who understand your goals.</p>
+      </div>
+
+      <div class="stats-row"><div><strong>120k</strong><span>Community members</span></div><i></i><div><strong>36k</strong><span>Interview stories</span></div></div>
+      <div class="quote-card"><span>“</span><p>I found the exact questions asked at my dream company. It changed how I prepared.</p><strong>— Nisha K.</strong></div>
+    </aside>
+
+    <section class="auth-content">
+      <div class="form-wrap">
+        <div class="mobile-brand"><span class="brand-mark"><mat-icon aria-hidden="true">forum</mat-icon></span>Interview<span>Hub</span></div>
+
+        <header><span class="eyebrow dark">CREATE ACCOUNT</span><h1>Build your profile</h1><p>Join a community built around honest career growth.</p></header>
+
+        <form>
+          <div class="name-grid">
+            <mat-form-field appearance="outline"><mat-label>First name</mat-label><input matInput name="firstName" placeholder="Mayur" autocomplete="given-name"></mat-form-field>
+            <mat-form-field appearance="outline"><mat-label>Last name</mat-label><input matInput name="lastName" placeholder="Patel" autocomplete="family-name"></mat-form-field>
+          </div>
+
+          <mat-form-field appearance="outline" class="full-field">
+            <mat-label>Email address</mat-label><mat-icon matPrefix>mail_outline</mat-icon>
+            <input matInput type="email" name="email" placeholder="you@example.com" autocomplete="email">
+          </mat-form-field>
+
+          <mat-form-field appearance="outline" class="full-field">
+            <mat-label>Password</mat-label><mat-icon matPrefix>lock_outline</mat-icon>
+            <input matInput type="password" name="password" placeholder="Create a strong password" autocomplete="new-password">
+            <button mat-icon-button matSuffix type="button" aria-label="Show password"><mat-icon>visibility_off</mat-icon></button>
+          </mat-form-field>
+
+          <mat-checkbox class="terms">I agree to the <a href="#">Terms</a> and <a href="#">Privacy Policy</a></mat-checkbox>
+          <button mat-raised-button class="primary-button" type="submit">Create account <mat-icon iconPositionEnd>arrow_forward</mat-icon></button>
+        </form>
+
+        <div class="divider"><span>or sign up with</span></div>
+        <button mat-stroked-button class="google-button" type="button"><span class="google-g" aria-hidden="true">G</span> Continue with Google</button>
+        <p class="switch-copy">Already have an account? <a href="/auth/login">Sign in</a></p>
+      </div>
+    </section>
+  </section>
+</main>

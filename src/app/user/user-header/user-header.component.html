@@ -1,0 +1,24 @@
+<mat-toolbar class="user-header">
+  <div class="header-left">
+    <a class="brand" href="/user/dashboard" aria-label="InterviewHub home">
+      <span class="brand-mark"><mat-icon aria-hidden="true">forum</mat-icon></span>
+      <span class="brand-name">Interview<span>Hub</span></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a class="nav-link active" href="/user/dashboard">Browse</a>
+      <a class="nav-link" href="/user/my-posts">My Posts</a>
+    </nav>
+  </div>
+
+  <div class="header-actions">
+    <button mat-stroked-button class="sign-in-button" type="button">
+      Sign in
+    </button>
+
+    <button mat-raised-button class="share-button" type="button" (click)="shareExperience()">
+      <mat-icon aria-hidden="true">add</mat-icon>
+      Share Experience
+    </button>
+  </div>
+</mat-toolbar>

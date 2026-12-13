@@ -1,0 +1,96 @@
+<main class="user-dashboard-layout">
+  <aside class="filter-sidebar">
+    <app-filter (filtredData)="receivaFilteredValues($event)"></app-filter>
+  </aside>
+
+  <section class="dashboard-content">
+    <section class="dashboard-header">
+      <div class="heading-copy">
+        <span class="section-label">INTERVIEW EXPERIENCES</span>
+        <h1>Frontend Interview Experience</h1>
+        <p>Round by round questions from developers who have been there.</p>
+      </div>
+
+      <div class="dashboard-tools">
+        <mat-form-field appearance="outline" class="search-field">
+          <mat-icon matPrefix>search</mat-icon>
+          <mat-label>Search experiences</mat-label>
+          <input matInput type="search" placeholder="Company, technology, role..."
+          [formControl]="searchControl"
+          >
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="sort-field">
+          <mat-label>Sort by</mat-label>
+          <mat-select value="newest">
+            <mat-option value="newest">Newest</mat-option>
+            <mat-option value="oldest">Oldest</mat-option>
+            <mat-option value="popular">Most popular</mat-option>
+          </mat-select>
+        </mat-form-field>
+      </div>
+    </section>
+
+    <section class="experience-list" aria-label="Interview experiences">
+      @for (experience of tempExpList; track experience.title) {
+        <mat-card class="experience-card">
+          <mat-card-header>
+            <div mat-card-avatar class="company-avatar">
+              {{ experience.companyName.charAt(0) }}
+            </div>
+
+            <mat-card-title>{{ experience.title }}</mat-card-title>
+            <mat-card-subtitle>
+              <mat-icon aria-hidden="true">business</mat-icon>
+              {{ experience.companyName }}
+              <span class="subtitle-dot"></span>
+              {{ experience.time }}
+            </mat-card-subtitle>
+          </mat-card-header>
+
+          <mat-card-content>
+            <p class="experience-description">{{ experience.description }}</p>
+
+            <div class="experience-meta">
+              <span class="meta-chip technology-chip">
+                <mat-icon aria-hidden="true">code</mat-icon>
+                {{ experience.technology }}
+              </span>
+              <span class="meta-chip">
+                <mat-icon aria-hidden="true">layers</mat-icon>
+                {{ experience.levelofRounds }}
+              </span>
+              <span class="meta-chip outcome-chip">
+                <mat-icon aria-hidden="true">check_circle</mat-icon>
+                {{ experience.outcome }}
+              </span>
+            </div>
+          </mat-card-content>
+
+          <mat-card-actions class="card-actions">
+            <button mat-button type="button">
+              <mat-icon aria-hidden="true">thumb_up</mat-icon>
+              {{ experience.votes }}
+            </button>
+            <button mat-button type="button">
+              <mat-icon aria-hidden="true">chat_bubble_outline</mat-icon>
+              {{ experience.comments }}
+            </button>
+            <button mat-button class="read-more-button" type="button">
+              Read experience
+              <mat-icon iconPositionEnd aria-hidden="true">arrow_forward</mat-icon>
+            </button>
+          </mat-card-actions>
+        </mat-card>
+      }
+
+      @empty {
+        <div class="empty-state">
+          <mat-icon aria-hidden="true">forum</mat-icon>
+          <h2>No experiences found</h2>
+          <p>Interview experiences will appear here when available.</p>
+        </div>
+      }
+    </section>
+  </section>
+</main>

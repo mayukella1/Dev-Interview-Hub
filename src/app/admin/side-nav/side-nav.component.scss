@@ -1,0 +1,201 @@
+:host {
+  display: block;
+  height: 100%;
+}
+
+.side-nav {
+  width: 248px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 18px 14px 16px;
+  border-right: 1px solid #e8ebe6;
+  background: #fff;
+  color: #4e574f;
+}
+
+.brand {
+  height: 54px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 8px 20px;
+  text-decoration: none;
+}
+
+.brand-mark {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: #234f3d;
+  color: #fff;
+}
+
+.brand-mark mat-icon {
+  width: 21px;
+  height: 21px;
+  font-size: 21px;
+}
+
+.brand-name {
+  color: #1d2c24;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -.5px;
+}
+
+.brand-name span {
+  color: #718a77;
+}
+
+.navigation {
+  flex: 1;
+}
+
+.nav-label {
+  margin: 8px 14px 8px;
+  color: #adb3ad;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.management-label {
+  margin-top: 24px;
+}
+
+.navigation mat-nav-list {
+  padding: 0;
+}
+
+.nav-item {
+  height: 44px !important;
+  margin: 3px 0;
+  padding: 0 12px !important;
+  border-radius: 9px;
+  color: #677067;
+  transition: .16s;
+}
+
+.nav-item:hover {
+  background: #f5f7f4;
+}
+
+.nav-item.active {
+  background: #edf3ee;
+  color: #245d45;
+  font-weight: 700;
+}
+
+.nav-item.active::before {
+  content: '';
+  position: absolute;
+  left: -14px;
+  width: 3px;
+  height: 24px;
+  border-radius: 0 3px 3px 0;
+  background: #245d45;
+}
+
+.nav-item mat-icon {
+  width: 20px !important;
+  height: 20px !important;
+  margin-right: 12px !important;
+  color: currentColor;
+  font-size: 20px;
+}
+
+.nav-item span[matListItemTitle] {
+  font-size: 13px;
+}
+
+.nav-count {
+  margin-left: auto;
+  color: #afb5af;
+  font-size: 10px;
+}
+
+.nav-badge {
+  width: 20px;
+  height: 20px;
+  display: grid;
+  place-items: center;
+  margin-left: auto;
+  border-radius: 6px;
+  background: #f7d9d6;
+  color: #b44d43;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.side-footer {
+  padding-top: 12px;
+}
+
+.help-card {
+  height: 66px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 10px;
+  border: 1px solid #e7ebe5;
+  border-radius: 11px;
+  background: #fafbf9;
+}
+
+.help-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  background: #edf3ee;
+  color: #315b48;
+}
+
+.help-icon mat-icon {
+  width: 18px;
+  height: 18px;
+  font-size: 18px;
+}
+
+.help-card div {
+  min-width: 0;
+}
+
+.help-card strong {
+  display: block;
+  color: #384238;
+  font-size: 11px;
+}
+
+.help-card p {
+  margin: 3px 0 0;
+  color: #9aa19a;
+  font-size: 9px;
+}
+
+.help-card .arrow {
+  width: 17px;
+  height: 17px;
+  margin-left: auto;
+  color: #adb3ad;
+  font-size: 17px;
+}
+
+@media (max-width: 900px) {
+  .side-nav { width: 82px; }
+  .brand { justify-content: center; margin-inline: 0; }
+  .brand-name, .nav-label, .nav-item span[matListItemTitle],
+  .nav-count, .nav-badge, .help-card div, .help-card .arrow { display: none; }
+  .nav-item { justify-content: center; padding: 0 !important; }
+  .nav-item mat-icon { margin: 0 !important; }
+  .help-card { justify-content: center; padding: 0; }
+  .help-icon { width: 40px; height: 40px; }
+}
+
+@media (max-width: 620px) {
+  :host { display: none; }
+}

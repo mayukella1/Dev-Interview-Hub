@@ -1,0 +1,306 @@
+:host {
+  display: block;
+  width: 100%;
+}
+
+.user-dashboard-layout {
+  width: min(1280px, calc(100% - 48px));
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+  margin: 24px auto 48px;
+}
+
+.filter-sidebar {
+  position: sticky;
+  top: 96px;
+}
+
+.dashboard-content {
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .user-dashboard-layout {
+    width: calc(100% - 32px);
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 16px;
+  }
+}
+
+@media (max-width: 760px) {
+  .user-dashboard-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-sidebar {
+    position: static;
+  }
+}
+
+.dashboard-header {
+  width: 100%;
+  padding: 8px 0 20px;
+}
+
+.heading-copy {
+  margin-bottom: 22px;
+}
+
+.section-label {
+  display: block;
+  margin-bottom: 8px;
+  color: #1565c0;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.heading-copy h1 {
+  margin: 0 0 8px;
+  color: #1f2937;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(30px, 4vw, 42px);
+  line-height: 1.08;
+  letter-spacing: -1.2px;
+}
+
+.heading-copy p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.dashboard-tools {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 170px;
+  align-items: center;
+  gap: 12px;
+}
+
+.search-field,
+.sort-field {
+  width: 100%;
+}
+
+.search-field mat-icon[matPrefix] {
+  margin-right: 8px;
+  color: #64748b;
+}
+
+.experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.experience-card {
+  overflow: hidden;
+  border: 1px solid #dbe5f1;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(21, 101, 192, .055);
+  transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+
+.experience-card:hover {
+  border-color: #a9c8ed;
+  box-shadow: 0 14px 32px rgba(21, 101, 192, .10);
+  transform: translateY(-2px);
+}
+
+.experience-card mat-card-header {
+  align-items: center;
+  padding: 20px 22px 12px;
+}
+
+.company-avatar {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  margin-right: 12px;
+  border-radius: 11px;
+  background: #1565c0;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.experience-card mat-card-title {
+  margin-bottom: 6px;
+  color: #1f2937;
+  font-size: 17px;
+  line-height: 1.35;
+}
+
+.experience-card mat-card-subtitle {
+  display: flex;
+  align-items: center;
+  color: #7b8798;
+  font-size: 12px;
+}
+
+.experience-card mat-card-subtitle mat-icon {
+  width: 15px;
+  height: 15px;
+  margin-right: 5px;
+  color: #1565c0;
+  font-size: 15px;
+}
+
+.subtitle-dot {
+  width: 3px;
+  height: 3px;
+  margin: 0 8px;
+  border-radius: 50%;
+  background: #b8c2ce;
+}
+
+.experience-card mat-card-content {
+  padding: 4px 22px 12px;
+}
+
+.experience-description {
+  margin: 0;
+  color: #526174;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.experience-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.meta-chip {
+  height: 30px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0 9px;
+  border: 1px solid #dfe8f3;
+  border-radius: 8px;
+  background: #f8fbff;
+  color: #5c6b7d;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.meta-chip mat-icon {
+  width: 15px;
+  height: 15px;
+  color: #1565c0;
+  font-size: 15px;
+}
+
+.technology-chip {
+  border-color: #c8daf3;
+  background: #edf5ff;
+  color: #155da8;
+}
+
+.outcome-chip {
+  border-color: #cfe5d8;
+  background: #eff8f2;
+  color: #3d7a55;
+}
+
+.outcome-chip mat-icon {
+  color: #3d7a55;
+}
+
+.card-actions {
+  min-height: 54px;
+  align-items: center;
+  padding: 6px 14px;
+  border-top: 1px solid #edf2f7;
+}
+
+.card-actions button {
+  color: #69768a;
+  font-size: 12px;
+}
+
+.card-actions button mat-icon {
+  width: 17px;
+  height: 17px;
+  margin-right: 4px;
+  font-size: 17px;
+}
+
+.card-actions .read-more-button {
+  margin-left: auto;
+  color: #1565c0;
+  font-weight: 700;
+}
+
+.empty-state {
+  min-height: 220px;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  border: 1px dashed #cbd8e7;
+  border-radius: 14px;
+  background: #fff;
+  text-align: center;
+}
+
+.empty-state mat-icon {
+  width: 40px;
+  height: 40px;
+  color: #1565c0;
+  font-size: 40px;
+}
+
+.empty-state h2 {
+  margin: 12px 0 4px;
+  color: #1f2937;
+  font-size: 17px;
+}
+
+.empty-state p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .dashboard-tools {
+    grid-template-columns: 1fr;
+  }
+
+  .heading-copy h1 {
+    font-size: 30px;
+  }
+
+  .experience-card mat-card-header {
+    align-items: flex-start;
+    padding-inline: 16px;
+  }
+
+  .experience-card mat-card-content {
+    padding-inline: 16px;
+  }
+
+  .company-avatar {
+    flex: none;
+  }
+
+  .experience-card mat-card-subtitle {
+    flex-wrap: wrap;
+  }
+
+  .card-actions {
+    flex-wrap: wrap;
+  }
+
+  .card-actions .read-more-button {
+    width: 100%;
+    margin: 4px 0 0;
+  }
+}

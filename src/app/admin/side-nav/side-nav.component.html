@@ -1,0 +1,45 @@
+<aside class="side-nav">
+  <a class="brand" href="/admin/dashboard" aria-label="InterviewHub admin dashboard">
+    <span class="brand-mark"><mat-icon aria-hidden="true">forum</mat-icon></span>
+    <span class="brand-name">Interview<span>Hub</span></span>
+  </a>
+
+  <nav class="navigation" aria-label="Admin navigation">
+    <p class="nav-label">WORKSPACE</p>
+    <mat-nav-list>
+      <a mat-list-item class="nav-item" routerLink="dashboard" routerLinkActive="active">
+        <mat-icon matListItemIcon>dashboard</mat-icon><span matListItemTitle>Dashboard</span>
+      </a>
+      <a mat-list-item class="nav-item" routerLink="users" routerLinkActive="active">
+        <mat-icon matListItemIcon>group</mat-icon><span matListItemTitle>Users</span><span class="nav-count">2.4k</span>
+      </a>
+      <a mat-list-item class="nav-item" routerLink="all-experiences" routerLinkActive="active">
+        <mat-icon matListItemIcon>article</mat-icon><span matListItemTitle>Experiences</span><span class="nav-count">12</span>
+      </a>
+      <a mat-list-item class="nav-item" routerLink="reports" routerLinkActive="active">
+        <mat-icon matListItemIcon>flag</mat-icon><span matListItemTitle>Reports</span><span class="nav-badge">8</span>
+      </a>
+    </mat-nav-list>
+
+    <p class="nav-label management-label">MANAGEMENT</p>
+    <mat-nav-list>
+      <a mat-list-item class="nav-item" href="#">
+        <mat-icon matListItemIcon>category</mat-icon><span matListItemTitle>Categories</span>
+      </a>
+      <a mat-list-item class="nav-item" href="#">
+        <mat-icon matListItemIcon>bar_chart</mat-icon><span matListItemTitle>Analytics</span>
+      </a>
+      <a mat-list-item class="nav-item" href="#">
+        <mat-icon matListItemIcon>settings</mat-icon><span matListItemTitle>Settings</span>
+      </a>
+    </mat-nav-list>
+  </nav>
+
+  <div class="side-footer">
+    <div class="help-card">
+      <span class="help-icon"><mat-icon>support_agent</mat-icon></span>
+      <div><strong>Need help?</strong><p>Visit the help center</p></div>
+      <mat-icon class="arrow">chevron_right</mat-icon>
+    </div>
+  </div>
+</aside>

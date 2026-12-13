@@ -1,0 +1,88 @@
+:host {
+  display: block;
+  width: 100%;
+}
+
+.filter-panel {
+  width: 100%;
+  padding: 20px;
+  border: 1px solid #dbe5f1;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(21, 101, 192, .05);
+}
+
+.filter-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.filter-heading > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.heading-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  background: #eaf3ff;
+  color: #1565c0;
+}
+
+.heading-icon mat-icon {
+  width: 18px;
+  height: 18px;
+  font-size: 18px;
+}
+
+.filter-heading h2 {
+  margin: 0;
+  color: #1f2937;
+  font-size: 17px;
+  line-height: 1;
+}
+
+.filter-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.filter-field {
+  width: 100%;
+}
+
+.filter-field mat-icon[matPrefix] {
+  margin-right: 8px;
+  color: #64748b;
+}
+
+.clear-button {
+  width: 100%;
+  height: 44px;
+  margin-top: 4px;
+  border-radius: 9px !important;
+  border-color: #dbe5f1 !important;
+  color: #1565c0 !important;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.clear-button mat-icon {
+  width: 18px;
+  height: 18px;
+  margin-right: 6px;
+  font-size: 18px;
+}
+
+@media (min-width: 761px) {
+  .filter-panel {
+    max-width: 280px;
+  }
+}

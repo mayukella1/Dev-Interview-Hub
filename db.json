@@ -1,0 +1,88 @@
+{
+  "experiences": [
+    {
+      "id": 1,
+      "technology": "Angular",
+      "levelofRounds": 2,
+      "outcome": "Offer",
+      "title": "Angular Developer, 3 yrs at a product company",
+      "description": "RXJS operators, change detection and a live-coding round building a typehead",
+      "companyName": "Northwind Labs",
+      "votes": 48,
+      "comments": 12,
+      "time": "2026-12-01 09:34 AM"
+    },
+    {
+      "id": 2,
+      "technology": "React",
+      "levelofRounds": 3,
+      "outcome": "Offer",
+      "title": "Frontend Engineer interview for a SaaS startup",
+      "description": "A practical JavaScript assessment, React state management discussion and a component architecture interview",
+      "companyName": "Vertex Solutions",
+      "votes": 36,
+      "comments": 8,
+      "time": "2026-11-30 05:20 PM"
+    },
+    {
+      "id": 3,
+      "technology": "Java",
+      "levelofRounds": 4,
+      "outcome": "Rejected",
+      "title": "Full Stack Java Developer role at a fintech",
+      "description": "Data structures, Spring Boot REST APIs, SQL optimization and a system design scenario",
+      "companyName": "Nova Finance",
+      "votes": 29,
+      "comments": 15,
+      "time": "2026-11-29 11:15 AM"
+    },
+    {
+      "id": 4,
+      "technology": "Python",
+      "levelofRounds": 3,
+      "outcome": "Offer",
+      "title": "Python Developer interview for a backend team",
+      "description": "Python collections, Flask APIs, database joins and a debugging exercise involving async tasks",
+      "companyName": "CloudPeak Technologies",
+      "votes": 41,
+      "comments": 9,
+      "time": "2026-11-28 03:45 PM"
+    },
+    {
+      "id": 5,
+      "technology": "Node.js",
+      "levelofRounds": 2,
+      "outcome": "Awaiting Result",
+      "title": "Backend Developer interview for an e-commerce platform",
+      "description": "Node.js event loop questions, Express middleware, authentication and a small order-processing API",
+      "companyName": "ShopGrid",
+      "votes": 22,
+      "comments": 6,
+      "time": "2026-11-27 10:10 AM"
+    },
+    {
+      "id": 6,
+      "technology": "Angular",
+      "levelofRounds": 4,
+      "outcome": "Rejected",
+      "title": "Senior Angular Developer interview for an enterprise project",
+      "description": "Signals, standalone components, accessibility, performance optimization and Angular architecture design",
+      "companyName": "EnterpriseCore",
+      "votes": 54,
+      "comments": 17,
+      "time": "2026-11-26 07:30 PM"
+    },
+    {
+      "companyName": "xxx",
+      "title": "Angular developer",
+      "expLevel": "junior",
+      "difficulty": "medium",
+      "technology": "typescript",
+      "levelofRounds": "offline-assessment",
+      "description": "what is typecript?",
+      "outcome": "rejected",
+      "tips": "all the best",
+      "id": 12
+    }
+  ]
+}

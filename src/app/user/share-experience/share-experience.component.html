@@ -1,0 +1,144 @@
+<main class="share-page">
+  <section class="share-form-card">
+    <header class="form-header">
+      <div class="header-icon"><mat-icon aria-hidden="true">rate_review</mat-icon></div>
+      <div>
+        <span class="eyebrow">COMMUNITY CONTRIBUTION</span>
+        <h1>Share your interview experience</h1>
+        <p>Help other developers prepare with honest, practical details.</p>
+      </div>
+    </header>
+
+    <form [formGroup]="shareExpForm" (ngSubmit)="formSubmit()">
+      <section class="form-section">
+        <h2>Basic details</h2>
+
+        <div class="two-column">
+          <mat-form-field appearance="outline">
+            <mat-label>Company name</mat-label>
+            <mat-icon matPrefix>business</mat-icon>
+            <input matInput placeholder="e.g. Google" formControlName="companyname">
+          </mat-form-field>
+
+          <mat-form-field appearance="outline">
+            <mat-label>Role</mat-label>
+            <mat-icon matPrefix>badge</mat-icon>
+            <input matInput placeholder="e.g. Frontend Developer" formControlName="role">
+          </mat-form-field>
+        </div>
+
+        <div class="two-column">
+          <mat-form-field appearance="outline">
+            <mat-label>Experience level</mat-label>
+            <mat-icon matPrefix>military_tech</mat-icon>
+            <mat-select formControlName="explevel">
+              <mat-option value="fresher">Fresher</mat-option>
+              <mat-option value="junior">1–3 years</mat-option>
+              <mat-option value="mid">3–5 years</mat-option>
+              <mat-option value="senior">5+ years</mat-option>
+            </mat-select>
+          </mat-form-field>
+
+          <mat-form-field appearance="outline">
+            <mat-label>Difficulty</mat-label>
+            <mat-icon matPrefix>speed</mat-icon>
+            <mat-select formControlName="difficulty">
+              <mat-option value="easy">Easy</mat-option>
+              <mat-option value="medium">Medium</mat-option>
+              <mat-option value="hard">Hard</mat-option>
+            </mat-select>
+          </mat-form-field>
+        </div>
+
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Technologies</mat-label>
+          <mat-icon matPrefix>code</mat-icon>
+          <mat-select formControlName="technologies" >
+            <mat-option value="angular">Angular</mat-option>
+            <mat-option value="react">React</mat-option>
+            <mat-option value="vue">Vue</mat-option>
+            <mat-option value="javascript">JavaScript</mat-option>
+            <mat-option value="typescript">TypeScript</mat-option>
+            <mat-option value="html-css">HTML / CSS</mat-option>
+            <mat-option value="nodejs">Node.js</mat-option>
+            <mat-option value="java">Java</mat-option>
+            <mat-option value="spring-boot">Spring Boot</mat-option>
+            <mat-option value="python">Python</mat-option>
+            <mat-option value="sql">SQL</mat-option>
+            <mat-option value="aws">AWS</mat-option>
+            <mat-option value="ui-design">UI / UX</mat-option>
+          </mat-select>
+        </mat-form-field>
+      </section>
+
+      <section class="form-section rounds-section">
+        <div class="section-title-row">
+          <div>
+            <span class="section-number">01</span>
+            <h2>Interview rounds</h2>
+          </div>
+        </div>
+
+        <div class="round-card">
+          <div class="round-title">
+            <span class="round-dot"></span>
+            <h3>Round 1</h3>
+          </div>
+
+          <mat-form-field appearance="outline" class="full-width">
+            <mat-label>Round type</mat-label>
+            <mat-icon matPrefix>event</mat-icon>
+            <mat-select formControlName="roundtype">
+              <mat-option value="online-assessment">Online assessment</mat-option>
+              <mat-option value="offline-assessment">Offline assessment</mat-option>
+              <mat-option value="technical-interview">Technical interview</mat-option>
+              <mat-option value="hr-interview">HR interview</mat-option>
+            </mat-select>
+          </mat-form-field>
+
+          <mat-form-field appearance="outline" class="full-width textarea-field">
+            <mat-label>Questions asked in this round</mat-label>
+            <textarea formControlName="questions"
+             matInput rows="5" placeholder="Describe the questions, coding tasks, or discussion points..."></textarea>
+          </mat-form-field>
+        </div>
+
+        <button mat-stroked-button class="add-round-button" type="button">
+          <mat-icon aria-hidden="true">add</mat-icon>
+          Add another round
+        </button>
+      </section>
+
+      <section class="form-section outcome-section">
+        <h2>Final outcome</h2>
+        <mat-radio-group formControlName="outcome" class="outcome-options" aria-label="Interview outcome">
+          <mat-radio-button value="selected">
+            <span class="outcome-label">Selected</span>
+          </mat-radio-button>
+          <mat-radio-button value="rejected">
+            <span class="outcome-label">Rejected</span>
+          </mat-radio-button>
+           <mat-radio-button value="rejected">
+            <span class="outcome-label">Pending</span>
+          </mat-radio-button>
+        </mat-radio-group>
+
+        <mat-form-field appearance="outline" class="full-width textarea-field tips-field">
+          <mat-label>Tips for others</mat-label>
+          <textarea formControlName="tips" matInput rows="4" placeholder="Share preparation advice or useful tips..."></textarea>
+        </mat-form-field>
+      </section>
+
+      <div class="form-actions">
+        <button mat-stroked-button class="draft-button" type="button">
+          <mat-icon aria-hidden="true">save</mat-icon>
+          Save draft
+        </button>
+        <button mat-raised-button class="publish-button" type="submit">
+          <mat-icon aria-hidden="true">publish</mat-icon>
+          Publish experience
+        </button>
+      </div>
+    </form>
+  </section>
+</main>

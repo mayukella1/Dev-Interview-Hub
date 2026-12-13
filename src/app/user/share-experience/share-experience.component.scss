@@ -1,0 +1,290 @@
+:host {
+  display: block;
+  min-height: calc(100vh - 72px);
+}
+
+.share-page {
+  min-height: calc(100vh - 72px);
+  padding: 38px 24px 56px;
+  background: #f4f7fb;
+}
+
+.share-form-card {
+  width: min(820px, 100%);
+  margin: 0 auto;
+  border: 1px solid #dbe5f1;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 16px 44px rgba(21, 101, 192, .08);
+}
+
+.form-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 28px 32px 24px;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.header-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  flex: none;
+  place-items: center;
+  border-radius: 12px;
+  background: #eaf3ff;
+  color: #1565c0;
+}
+
+.header-icon mat-icon {
+  width: 24px;
+  height: 24px;
+  font-size: 24px;
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: 5px;
+  color: #1565c0;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.form-header h1 {
+  margin: 0;
+  color: #1f2937;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 29px;
+  line-height: 1.15;
+  letter-spacing: -.7px;
+}
+
+.form-header p {
+  margin: 6px 0 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+form {
+  padding: 0 32px 28px;
+}
+
+.form-section {
+  padding: 26px 0;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.form-section h2 {
+  margin: 0 0 18px;
+  color: #253449;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.technology-group {
+  margin-top: 2px;
+}
+
+.group-label {
+  display: block;
+  margin-bottom: 9px;
+  color: #526174;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.technology-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.technology-options mat-checkbox {
+  min-width: 130px;
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid #dbe5f1;
+  border-radius: 9px;
+  background: #fbfdff;
+}
+
+.section-title-row > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 16px;
+}
+
+.section-title-row h2 {
+  margin: 0;
+}
+
+.section-number {
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: #1565c0;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.round-card {
+  padding: 18px;
+  border: 1px solid #dbe5f1;
+  border-radius: 12px;
+  background: #fafcff;
+}
+
+.round-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.round-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #1565c0;
+  box-shadow: 0 0 0 4px #eaf3ff;
+}
+
+.round-title h3 {
+  margin: 0;
+  color: #2d3a4a;
+  font-size: 13px;
+}
+
+.textarea-field textarea {
+  resize: vertical;
+}
+
+.add-round-button {
+  width: 100%;
+  height: 44px;
+  margin-top: 12px;
+  border-style: dashed !important;
+  border-color: #90b5df !important;
+  border-radius: 9px !important;
+  color: #1565c0 !important;
+  font-weight: 700;
+}
+
+.outcome-options {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.outcome-options mat-radio-button {
+  min-width: 160px;
+  height: 48px;
+  padding: 0 12px;
+  border: 1px solid #dbe5f1;
+  border-radius: 9px;
+  background: #fbfdff;
+}
+
+.outcome-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #526174;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.outcome-label mat-icon {
+  width: 18px;
+  height: 18px;
+  color: #1565c0;
+  font-size: 18px;
+}
+
+.tips-field {
+  margin-bottom: 0;
+}
+
+.form-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding-top: 24px;
+}
+
+.form-actions button {
+  height: 48px;
+  border-radius: 9px !important;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.draft-button {
+  border-color: #dbe5f1 !important;
+  color: #526174 !important;
+}
+
+.publish-button {
+  background: #1565c0 !important;
+  color: #fff !important;
+  box-shadow: 0 10px 20px rgba(21, 101, 192, .16) !important;
+}
+
+@media (max-width: 650px) {
+  .share-page {
+    padding: 20px 12px 36px;
+  }
+
+  .form-header {
+    align-items: flex-start;
+    padding: 22px 18px;
+  }
+
+  .header-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .form-header h1 {
+    font-size: 23px;
+  }
+
+  form {
+    padding: 0 18px 22px;
+  }
+
+  .two-column {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .technology-options,
+  .outcome-options {
+    flex-direction: column;
+  }
+
+  .technology-options mat-checkbox,
+  .outcome-options mat-radio-button {
+    width: 100%;
+  }
+
+  .form-actions {
+    grid-template-columns: 1fr;
+  }
+}

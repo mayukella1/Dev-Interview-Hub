@@ -1,1 +1,133 @@
-/* You can add global styles to this file, and also import other style files */
+// Custom Theming for Angular Material
+// For more information: https://material.angular.dev/guide/theming
+@use '@angular/material' as mat;
+
+html {
+  @include mat.theme((
+    color: (
+      theme-type: light,
+      primary: mat.$blue-palette,
+    //   tertiary: mat.$blue-palette,
+    ),
+    typography: Roboto,
+    density: 0,
+  ));
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-width: 320px;
+  height: 100%;
+}
+
+body {
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+  background: #fafafa;
+  color: #212121;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+/* Consistent blue application theme */
+:root {
+  --app-blue: #1565c0;
+  --app-blue-dark: #0d47a1;
+  --app-blue-light: #bbdefb;
+  --app-blue-soft: #eaf3ff;
+  --app-text: #1f2937;
+  --app-muted: #64748b;
+  --app-border: #dbe5f1;
+  --app-background: #f4f7fb;
+  --app-surface: #ffffff;
+}
+
+body {
+  background: var(--app-background);
+  color: var(--app-text);
+}
+
+/* Authentication screens */
+.auth-shell { background: var(--app-background) !important; }
+.auth-card { border-color: var(--app-border) !important; background: var(--app-surface) !important; }
+.auth-visual,
+.side-panel { background: linear-gradient(145deg, #0d47a1 0%, #1565c0 62%, #1e88e5 100%) !important; }
+.brand-mark,
+.mobile-brand .brand-mark,
+.recovery-icon,
+.key-icon { background: var(--app-blue-light) !important; color: var(--app-blue-dark) !important; }
+.brand > span:last-child span,
+.mobile-brand span:last-child,
+.visual-copy h2 em,
+.side-copy h2 em,
+.stats-row strong,
+.quote-card strong,
+.quote-card .quote-mark,
+.check-row a,
+.label-row a,
+.switch-copy a,
+.back-link,
+.help-card a { color: var(--app-blue-light) !important; }
+.eyebrow,
+.eyebrow.dark { color: var(--app-blue-light) !important; }
+.auth-content h1,
+.auth-content h2 { color: var(--app-text) !important; }
+.auth-content header p,
+.switch-copy,
+.help-card { color: var(--app-muted) !important; }
+.story-card,
+.quote-card,
+.key-icon,
+.help-card { border-color: rgba(255,255,255,.18) !important; }
+.recovery-icon,
+.help-card { background: var(--app-blue-soft) !important; color: var(--app-blue-dark) !important; }
+.avatar-one { background: #90caf9 !important; }
+.avatar-two { background: #42a5f5 !important; }
+.avatar-three { background: #0d47a1 !important; }
+.input-wrap,
+.mat-mdc-form-field { --mdc-outlined-text-field-outline-color: var(--app-border); --mdc-outlined-text-field-hover-outline-color: #90caf9; --mdc-outlined-text-field-focus-outline-color: var(--app-blue); }
+.input-wrap:focus-within { border-color: var(--app-blue) !important; box-shadow: 0 0 0 3px rgba(21,101,192,.10) !important; }
+.check-row input,
+.terms input { accent-color: var(--app-blue); }
+.primary-button,
+.primary-button.mdc-button,
+.primary-button.mat-mdc-raised-button { background: var(--app-blue) !important; color: #fff !important; box-shadow: 0 10px 24px rgba(21,101,192,.18) !important; }
+.primary-button:hover,
+.primary-button.mdc-button:hover,
+.primary-button.mat-mdc-raised-button:hover { background: var(--app-blue-dark) !important; }
+.primary-button mat-icon,
+.primary-button svg { color: #fff !important; stroke: #fff !important; }
+.google-button,
+.google-button.mdc-button,
+.google-button.mat-mdc-outlined-button { border-color: var(--app-border) !important; color: var(--app-text) !important; }
+.divider,
+.divider span { color: var(--app-muted) !important; }
+.divider::before,
+.divider::after { background: var(--app-border) !important; }
+
+/* Admin layout */
+.admin-layout,
+.admin-content { background: var(--app-background) !important; }
+.admin-header { background: var(--app-surface) !important; border-bottom-color: var(--app-border) !important; }
+.side-nav { background: #fafdff !important; border-right-color: var(--app-border) !important; }
+.brand-name { color: var(--app-text) !important; }
+.brand-name span { color: var(--app-blue) !important; }
+.brand-mark { background: var(--app-blue) !important; color: #fff !important; }
+.nav-item.active { background: var(--app-blue-soft) !important; color: var(--app-blue) !important; }
+.nav-item.active::before { background: var(--app-blue) !important; }
+.nav-badge { background: var(--app-blue) !important; color: #fff !important; }
+.help-icon { background: var(--app-blue-soft) !important; color: var(--app-blue) !important; }
+.profile-avatar { background: var(--app-blue) !important; color: #fff !important; }
+.header-search { background: #f8fbff !important; border-color: var(--app-border) !important; }
+
+/* Material form fields */
+.mat-mdc-form-field {
+  width: 100%;
+}
