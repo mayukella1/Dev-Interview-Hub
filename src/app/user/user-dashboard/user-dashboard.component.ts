@@ -47,14 +47,16 @@ export class UserDashboardComponent implements OnInit {
     })
     this.userDashboardService.getExperienceDetails().subscribe({
       next: (response) => {
-        // console.log(response)
-        this.experiences = response as InterviewExperience[];
-        this.tempExpList = response as InterviewExperience[];
+        console.log(response.content)
+        // console.log(response.companyName)
+        this.experiences = response.content as InterviewExperience[];
+
+        this.tempExpList = response.content as InterviewExperience[];
         console.log('afte api call ',this.tempExpList);
 
       },
       error: (error) => {
-        console.error('Unable to load interview experiences:', error);
+        // console.error('Unable to load interview experiences:', error);
       }
     });
   }
@@ -63,8 +65,8 @@ export class UserDashboardComponent implements OnInit {
     console.log('called')
     this.tempExpList = this.experiences.filter(user => {
       const searchResult = user.companyName.toLowerCase().includes(this.searchMessage.toLowerCase())
-      const technologyResult = user.technology.toLowerCase().includes(this.receiveTechData.toLowerCase())
-      const outcomeResult = user.outcome.toLowerCase().includes(this.receiveOutcomeData.toLowerCase())
+      const technologyResult = user.technologies.toLowerCase().includes(this.receiveTechData.toLowerCase())
+      const outcomeResult = user.finalFeedback.toLowerCase().includes(this.receiveOutcomeData.toLowerCase())
       console.log(technologyResult)
       return searchResult && technologyResult && outcomeResult
       // return searchResult

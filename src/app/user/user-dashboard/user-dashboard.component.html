@@ -31,66 +31,105 @@
       </div>
     </section>
 
+
     <section class="experience-list" aria-label="Interview experiences">
-      @for (experience of tempExpList; track experience.title) {
-        <mat-card class="experience-card">
-          <mat-card-header>
-            <div mat-card-avatar class="company-avatar">
-              {{ experience.companyName.charAt(0) }}
-            </div>
 
-            <mat-card-title>{{ experience.title }}</mat-card-title>
-            <mat-card-subtitle>
-              <mat-icon aria-hidden="true">business</mat-icon>
+      @for (experience of tempExpList; track experience.id) {
+
+      <mat-card class="experience-card">
+
+        <mat-card-header>
+          <div class="company-avatar" aria-hidden="true">
+            <mat-icon>business</mat-icon>
+          </div>
+
+          <div class="card-heading-copy">
+            <mat-card-title>
               {{ experience.companyName }}
+            </mat-card-title>
+
+            <mat-card-subtitle>
+              <mat-icon>work_outline</mat-icon>
+              {{ experience.role }}
               <span class="subtitle-dot"></span>
-              {{ experience.time }}
+              {{ experience.experienceLevel }} years exp
             </mat-card-subtitle>
-          </mat-card-header>
+          </div>
 
-          <mat-card-content>
-            <p class="experience-description">{{ experience.description }}</p>
+        </mat-card-header>
 
-            <div class="experience-meta">
-              <span class="meta-chip technology-chip">
-                <mat-icon aria-hidden="true">code</mat-icon>
-                {{ experience.technology }}
-              </span>
-              <span class="meta-chip">
-                <mat-icon aria-hidden="true">layers</mat-icon>
-                {{ experience.levelofRounds }}
-              </span>
-              <span class="meta-chip outcome-chip">
-                <mat-icon aria-hidden="true">check_circle</mat-icon>
-                {{ experience.outcome }}
-              </span>
+        <mat-card-content>
+
+          <div class="experience-meta">
+
+            <span class="meta-chip">
+              <mat-icon>signal_cellular_alt</mat-icon>
+              {{ experience.diffcultyLevel }}
+            </span>
+
+            <span class="meta-chip technology-chip">
+              <mat-icon>code</mat-icon>
+              {{ experience.technologies }}
+            </span>
+
+            <span class="meta-chip outcome-chip">
+              <mat-icon>check_circle_outline</mat-icon>
+              {{ experience.finalFeedback }}
+            </span>
+
+          </div>
+
+          <div class="experience-description">
+            <h3>Interview Questions</h3>
+            @for (item of experience.questions; track item.id) {
+            <div class="question-item">
+              <p class="question">
+                {{ $index + 1 }}. {{ item.questions }}
+              </p>
             </div>
-          </mat-card-content>
+            }
+          </div>
 
-          <mat-card-actions class="card-actions">
-            <button mat-button type="button">
-              <mat-icon aria-hidden="true">thumb_up</mat-icon>
-              {{ experience.votes }}
-            </button>
-            <button mat-button type="button">
-              <mat-icon aria-hidden="true">chat_bubble_outline</mat-icon>
-              {{ experience.comments }}
-            </button>
-            <button mat-button class="read-more-button" type="button">
-              Read experience
-              <mat-icon iconPositionEnd aria-hidden="true">arrow_forward</mat-icon>
-            </button>
-          </mat-card-actions>
-        </mat-card>
+          <div class="experience-description">
+            <h3>Tips for Candidates</h3>
+            <p>{{ experience.tipsForOthers }}</p>
+          </div>
+
+        </mat-card-content>
+
+        <mat-card-actions class="card-actions">
+
+          <button mat-button>
+            <mat-icon>thumb_up</mat-icon>
+            Helpful
+          </button>
+
+          <button mat-button>
+            <mat-icon>comment</mat-icon>
+            Discuss
+          </button>
+
+          <button mat-button class="read-more-button">
+            Read More
+            <mat-icon>arrow_forward</mat-icon>
+          </button>
+
+        </mat-card-actions>
+
+      </mat-card>
+
       }
-
       @empty {
-        <div class="empty-state">
-          <mat-icon aria-hidden="true">forum</mat-icon>
-          <h2>No experiences found</h2>
-          <p>Interview experiences will appear here when available.</p>
-        </div>
+
+      <div class="empty-state">
+        <mat-icon aria-hidden="true">forum</mat-icon>
+        <h2>No experiences found</h2>
+        <p>Interview experiences will appear here when available.</p>
+      </div>
+
       }
+
     </section>
+
   </section>
 </main>

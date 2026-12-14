@@ -3,6 +3,9 @@
   position: sticky;
   top: 0;
   z-index: 30;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
 .user-header {
@@ -49,7 +52,7 @@
 .brand-name {
   color: #1f2937;
   font-size: 19px;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: -.6px;
 }
 
@@ -97,17 +100,26 @@
   gap: 10px;
 }
 
+:host ::ng-deep .mat-mdc-outlined-button {
+  --mdc-outlined-button-outline-color: transparent;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
 .sign-in-button,
 .share-button {
   height: 42px !important;
   border-radius: 9px !important;
   font-size: 13px !important;
   font-weight: 700 !important;
+  border: 0 !important;
+  letter-spacing: 0;
+  text-rendering: geometricPrecision;
 }
 
 .sign-in-button {
   min-width: 88px;
-  border-color: #dbe5f1 !important;
+  border: 1px solid #dbe5f1 !important;
   color: #3f4b5a !important;
   background: #fff !important;
 }
@@ -117,6 +129,17 @@
   background: #1565c0 !important;
   color: #fff !important;
   box-shadow: 0 8px 18px rgba(21, 101, 192, .18) !important;
+}
+
+.sign-in-button ::ng-deep .mdc-button__label,
+.share-button ::ng-deep .mdc-button__label {
+  letter-spacing: 0;
+  font-weight: 700;
+}
+
+.sign-in-button ::ng-deep .mdc-button__ripple,
+.share-button ::ng-deep .mdc-button__ripple {
+  opacity: 0;
 }
 
 .share-button mat-icon {

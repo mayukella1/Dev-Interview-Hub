@@ -8,6 +8,7 @@ import { MatRadioModule } from '@angular/material/radio';
 import { MatSelectModule } from '@angular/material/select';
 import { UserDashboardService } from '../user-dashboard.service';
 import { Router } from '@angular/router';
+import { InterviewExpRequest } from '../user.modal';
 
 @Component({
   selector: 'app-share-experience',
@@ -30,28 +31,26 @@ export class ShareExperienceComponent implements OnInit{
     this.shareExpForm = new FormGroup({
       companyname:new FormControl(''),
       role:new FormControl(''),
-      explevel:new FormControl(''),
-      difficulty:new FormControl(''),
+      experienceLevel:new FormControl(''),
+      diffcultyLevel:new FormControl(''),
       technologies:new FormControl(''),
-      roundtype:new FormControl(''),
-      questions:new FormControl(''),
-      outcome:new FormControl(''),
-      tips:new FormControl('')
+      finalFeedback:new FormControl(''),
+      tipsForOthers:new FormControl(''),
+      questions:new FormControl('')
     })
   }
 
   formSubmit(){
     console.log(this.shareExpForm.value);
-    const expDetailsRequest = {
+    const expDetailsRequest:InterviewExpRequest = {
       companyName: this.shareExpForm.value.companyname,
-      title: this.shareExpForm.value.role,
-      expLevel: this.shareExpForm.value.explevel,
-      difficulty: this.shareExpForm.value.difficulty,
-      technology: this.shareExpForm.value.technologies,
-      levelofRounds: this.shareExpForm.value.roundtype,
-      description: this.shareExpForm.value.questions,
-      outcome: this.shareExpForm.value.outcome,
-      tips: this.shareExpForm.value.tips,
+      role: this.shareExpForm.value.role,
+      experienceLevel: Number(this.shareExpForm.value.experienceLevel),
+      difficultyLevel: this.shareExpForm.value.diffcultyLevel,
+      technologies: this.shareExpForm.value.technologies,
+      finalFeedback: this.shareExpForm.value.finalFeedback,
+      tipsForOthers: this.shareExpForm.value.tipsForOthers,
+      questions: [this.shareExpForm.value.questions]
     }
     this.userService.addExperienceDetails(expDetailsRequest).subscribe({
       next:(resp)=>{

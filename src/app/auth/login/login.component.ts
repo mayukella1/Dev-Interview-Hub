@@ -29,8 +29,8 @@ export class LoginComponent implements OnInit {
 
   ngOnInit(): void {
     this.loginForm = new FormGroup({
-      email: new FormControl('', [Validators.required,Validators.email]),
-      password: new FormControl('', [Validators.required,Validators.minLength(6)])
+      email: new FormControl('', [Validators.required, Validators.email]),
+      password: new FormControl('', [Validators.required, Validators.minLength(6)])
     })
   }
 
@@ -43,9 +43,17 @@ export class LoginComponent implements OnInit {
       this.authService.getLogin(reqBody).subscribe({
         next: (resp) => {
           console.log(resp);
-          localStorage.setItem('token-key', resp.token)
-          console.log(localStorage.getItem('token-key'))
-          this.router.navigate(['/admin/dashboard'])
+          localStorage.setItem('token-key', resp.accessToken);
+          localStorage.setItem('role', resp.role)
+          console.log(localStorage.getItem('token-key'));
+          console.log(localStorage.getItem('role'));
+          if (resp.role == 'USER') {
+            this.router.navigate(['/user/dashboard'])
+          }
+          else {
+            this.router.navigate(['/admin/dashboard'])
+
+          }
         },
         error: (err) => {
           console.log(err)
@@ -55,7 +63,7 @@ export class LoginComponent implements OnInit {
 
   }
 
-  createAccount(){
+  createAccount() {
     this.router.navigate(['/auth/create-account'])
   }
 

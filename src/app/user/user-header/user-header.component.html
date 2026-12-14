@@ -12,13 +12,18 @@
   </div>
 
   <div class="header-actions">
-    <button mat-stroked-button class="sign-in-button" type="button">
+    <button mat-stroked-button class="sign-in-button" type="button" (click)="goToSignin()">
       Sign in
     </button>
+
 
     <button mat-raised-button class="share-button" type="button" (click)="shareExperience()">
       <mat-icon aria-hidden="true">add</mat-icon>
       Share Experience
+    </button>
+
+     <button mat-stroked-button class="share-button" type="button" (click)="logout()">
+      Logout
     </button>
   </div>
 </mat-toolbar>

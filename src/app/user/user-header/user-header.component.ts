@@ -15,4 +15,13 @@ export class UserHeaderComponent {
 shareExperience(){
   this.router.navigate(['/user/share-experience'])
 }
+
+goToSignin(){
+  this.router.navigate(['/auth/create-account'])
+}
+
+logout(){
+  localStorage.clear();
+  this.router.navigate(['/auth/login'])
+}
 }

@@ -4,10 +4,17 @@ export interface LoginRequest {
 }
 
 export interface LoginResponse {
-    success: boolean,
-    message: string,
-    token: string,
-    data: LoginResponseData
+    // success: boolean,
+    // message: string,
+    // token: string,
+    // data: LoginResponseData
+    id: number;
+    name: string;
+    email: string;
+    accessToken: string;
+    tokenType: string;
+    role:string,
+    expiresAt: string;
 }
 
 export interface LoginResponseData {
@@ -18,8 +25,7 @@ export interface LoginResponseData {
 }
 
 export interface CreateAccountRequest {
-    firstName:string,
-    lastName:string,
-    email:string,
-    password:string
+    name:string,
+    email: string,
+    password: string
 }
